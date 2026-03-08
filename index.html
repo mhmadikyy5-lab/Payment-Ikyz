@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IkyzPayment</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(180deg,#1a0d00,#0f0f0f);
+color:white;
+text-align:center;
+margin:0;
+}
+
+.header{
+padding:40px 20px;
+}
+
+.logo{
+width:120px;
+height:120px;
+border:4px solid orange;
+border-radius:50%;
+margin:auto;
+box-shadow:0 0 20px orange;
+}
+
+h1{
+color:orange;
+font-size:38px;
+}
+
+.card{
+background:linear-gradient(45deg,#103b22,#062a14);
+margin:15px;
+padding:20px;
+border-radius:15px;
+}
+
+.copy{
+background:#222;
+padding:12px;
+border-radius:10px;
+margin-top:10px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<div class="logo"></div>
+
+<h1>IkyzPayment</h1>
+
+<p>Solusi pembayaran digital cepat,<br>aman, dan terpercaya</p>
+
+</div>
+
+
+<div class="card">
+<h3>WhatsApp</h3>
+<div class="copy" onclick="copy('+2250706219537')">
++2250706219537
+</div>
+</div>
+
+
+<div class="card">
+<h3>Telegram</h3>
+<div class="copy" onclick="copy@ikyyzzy')">
+@ikyyzzy
+</div>
+</div>
+
+
+<h2>Metode Pembayaran</h2>
+
+
+<div class="card">
+
+<h3>DANA</h3>
+<p>Klik untuk salin nomor</p>
+
+<div class="copy" onclick="copy('085782121723')">
+085782121723
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h3>GoPay</h3>
+<p>Klik untuk salin nomor</p>
+
+<div class="copy" onclick="copy('085782121723')">
+085782121723
+</div>
+
+</div>
+
+
+<script>
+
+function copy(text){
+
+navigator.clipboard.writeText(text)
+
+alert("Nomor berhasil disalin")
+
+}
+
+</script>
+
+</body>
+</html>
